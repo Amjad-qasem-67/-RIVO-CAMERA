@@ -4,19 +4,22 @@ name: Build RIVO CAMERA APK
 on:
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - 'RivoCamera-GitHub-Build.zip'
       - '.github/workflows/build.yml'
 
 jobs:
   build:
+    name: Build Android APK
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Download repository
         uses: actions/checkout@v4
 
-      - name: Setup Java
+      - name: Setup Java 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -29,16 +32,24 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: |
+            platform-tools
+            platforms;android-35
+            build-tools;35.0.0
 
-      - name: Extract project
-        run: unzip RivoCamera-GitHub-Build.zip
+      - name: Extract RIVO CAMERA
+        run: |
+          unzip -q RivoCamera-GitHub-Build.zip -d extracted
+          ls -la extracted/RivoCamera
 
       - name: Build APK
-        working-directory: RivoCamera
-        run: gradle assembleDebug
+        working-directory: extracted/RivoCamera
+        run: gradle --no-daemon assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: RIVO-CAMERA-APK
-          path: RivoCamera/app/build/outputs/apk/debug/*.apk
+          path: extracted/RivoCamera/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
