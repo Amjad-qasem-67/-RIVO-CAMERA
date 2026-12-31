@@ -21,16 +21,20 @@ jobs:
       - name: Extract project into repository root
         run: |
           set -e
-          unzip -q RivoCamera-Gemini-AI-4K.zip -d extracted
-          test -f extracted/RivoCamera/settings.gradle.kts
-          rsync -a --exclude='.github/' extracted/RivoCamera/ ./
-          rm -rf extracted RivoCamera-Gemini-AI-4K.zip
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if ! git diff --cached --quiet; then
-            git commit -m "Add RIVO CAMERA source files"
-            git push
+          if [ -f RivoCamera-Gemini-AI-4K.zip ]; then
+            unzip -q RivoCamera-Gemini-AI-4K.zip -d extracted
+            test -f extracted/RivoCamera/settings.gradle.kts
+            rsync -a --exclude='.github/' extracted/RivoCamera/ ./
+            rm -rf extracted RivoCamera-Gemini-AI-4K.zip
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            if ! git diff --cached --quiet; then
+              git commit -m "Add RIVO CAMERA source files"
+              git push
+            fi
+          else
+            echo "Source files are already extracted."
           fi
 
       - name: Set up JDK 17
