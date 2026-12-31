@@ -127,3 +127,15 @@ class AppPreferences(private val context: Context) {
         context.dataStore.edit { it[Keys.LANGUAGE] = language.name }
     }
 
+    suspend fun setAiEnabled(enabled: Boolean) {
+        context.dataStore.edit { it[Keys.AI_ENABLED] = enabled }
+    }
+
+    suspend fun setGeminiApiKey(apiKey: String) {
+        context.dataStore.edit { it[Keys.GEMINI_KEY] = apiKey.trim() }
+    }
+
+    suspend fun setAiPrompt(prompt: String) {
+        context.dataStore.edit { it[Keys.AI_PROMPT] = prompt }
+    }
+}
