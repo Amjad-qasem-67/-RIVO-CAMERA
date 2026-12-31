@@ -7,7 +7,7 @@ on:
     branches:
       - main
     paths:
-      - 'RivoCamera-GitHub-Build.zip'
+      - 'RivoCamera-Gemini-AI-4K.zip'
       - '.github/workflows/build.yml'
 
 jobs:
@@ -51,7 +51,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q RivoCamera-GitHub-Build.zip -d extracted
+          unzip -q RivoCamera-Gemini-AI-4K.zip -d extracted
           ls -la extracted/RivoCamera
 
       - name: Build APK
