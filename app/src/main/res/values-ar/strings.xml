@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RIVO CAMERA</string>
+    <string name="splash_tagline">عدسات احترافية • رؤية مستقبلية</string>
+
+    <!-- Permissions -->
+    <string name="perm_title">أذونات الكاميرا والاستوديو</string>
+    <string name="perm_subtitle">يحتاج تطبيق RIVO CAMERA إلى صلاحيات حقيقية للوصول إلى الكاميرا والميكروفون والوسائط للتصوير والحفظ بجودة عالية.</string>
+    <string name="perm_camera_title">الكاميرا</string>
+    <string name="perm_camera_desc">مطلوبة للمعاينة المباشرة والتحكم الاحترافي وتقريب 100x.</string>
+    <string name="perm_mic_title">الميكروفون</string>
+    <string name="perm_mic_desc">مطلوب لتسجيل الصوت في أوضاع الفيديو والحركة البطيئة.</string>
+    <string name="perm_storage_title">الصور والفيديوهات</string>
+    <string name="perm_storage_desc">مطلوبة لعرض الصور وتعديلها ومشاركتها وحفظها في المعرض.</string>
+    <string name="perm_grant_btn">منح الأذونات</string>
+    <string name="perm_open_settings">فتح إعدادات النظام</string>
+    <string name="perm_denied_msg">تم رفض بعض الأذونات. يرجى تفعيلها من إعدادات النظام لتشغيل جميع ميزات الكاميرا.</string>
+    <string name="perm_granted">مفعّل</string>
+    <string name="perm_missing">غير مفعّل</string>
+
+    <!-- Shooting Modes -->
+    <string name="mode_photo">صورة</string>
+    <string name="mode_video">فيديو</string>
+    <string name="mode_portrait">بورتريه</string>
+    <string name="mode_night">ليلي</string>
+    <string name="mode_pro">احترافي Pro</string>
+    <string name="mode_macro">ماكرو</string>
+    <string name="mode_slow_mo">بطيء</string>
+    <string name="mode_time_lapse">تايم لابس</string>
+    <string name="mode_panorama">بانوراما</string>
+
+    <!-- Camera Controls -->
+    <string name="zoom_optical">بصري</string>
+    <string name="zoom_hybrid">هجين</string>
+    <string name="zoom_digital">رقمي</string>
+    <string name="flash_off">إيقاف</string>
+    <string name="flash_auto">تلقائي</string>
+    <string name="flash_on">تشغيل</string>
+    <string name="flash_torch">كشاف</string>
+    <string name="flash_unavailable">الفلاش غير متوفر في هذه العدسة</string>
+    <string name="switch_camera">تبديل الكاميرا</string>
+    <string name="open_gallery">المعرض</string>
+    <string name="open_settings">الإعدادات</string>
+    <string name="pro_panel">لوحة Pro</string>
+    <string name="capture_saved">تم الحفظ في %1$s</string>
+    <string name="capture_error">فشل الالتقاط: %1$s</string>
+    <string name="recording_paused">متوقف مؤقتاً</string>
+    <string name="panorama_hint">حرّك الهاتف ببطء وثبات نحو اليمين</string>
+    <string name="panorama_captured">الإطارات: %1$d / %2$d</string>
+    <string name="panorama_stitching">جارٍ دمج البانوراما…</string>
+    <string name="timelapse_running">تايم لابس • %1$d إطار</string>
+    <string name="slowmo_unsupported_note">التصوير فائق السرعة 120/240 إطار غير مدعوم في هذا المستشعر؛ يتم استخدام الحد الأقصى %1$d إطار/ث</string>
+    <string name="macro_unsupported_note">عدسة ماكرو مخصصة غير متوفرة؛ يتم استخدام أقرب مسافة تركيز</string>
+    <string name="stabilization_active">تثبيت مفعّل</string>
+
+    <!-- Pro Controls -->
+    <string name="pro_iso">ISO</string>
+    <string name="pro_shutter">الغالق</string>
+    <string name="pro_focus">التركيز</string>
+    <string name="pro_wb">توازن الأبيض</string>
+    <string name="pro_ev">التعريض</string>
+    <string name="pro_res">الدقة</string>
+    <string name="pro_fps">الإطارات</string>
+    <string name="pro_grid">الشبكة</string>
+    <string name="pro_histogram">الرسم البياني</string>
+    <string name="pro_auto">تلقائي</string>
+    <string name="pro_manual_unsupported">التحكم اليدوي الكامل محدود على هذا الجهاز</string>
+
+    <!-- Grid Types -->
+    <string name="grid_off">إيقاف</string>
+    <string name="grid_thirds">3×3</string>
+    <string name="grid_golden">ذهبية</string>
+    <string name="grid_crosshair">تقاطع</string>
+
+    <!-- White Balance -->
+    <string name="wb_auto">تلقائي</string>
+    <string name="wb_daylight">نهاري</string>
+    <string name="wb_cloudy">غائم</string>
+    <string name="wb_tungsten">تنجستن</string>
+    <string name="wb_fluorescent">فلورسنت</string>
+
+    <!-- Gallery & Editor -->
+    <string name="gallery_title">معرض RIVO</string>
+    <string name="gallery_empty">لا توجد صور أو فيديوهات بعد</string>
+    <string name="gallery_today">اليوم</string>
+    <string name="gallery_yesterday">أمس</string>
+    <string name="gallery_share">مشاركة</string>
+    <string name="gallery_delete">حذف</string>
+    <string name="gallery_edit">تعديل</string>
+    <string name="gallery_info">التفاصيل</string>
+    <string name="editor_title">محرر الاستوديو</string>
+    <string name="editor_save">حفظ نسخة</string>
+    <string name="editor_saved">تم حفظ الصورة المعدلة بالدقة الأصلية</string>
+    <string name="editor_filters">فلاتر</string>
+    <string name="editor_adjust">تعديلات</string>
+    <string name="editor_brightness">السطوع</string>
+    <string name="editor_contrast">التباين</string>
+    <string name="editor_saturation">التشبع</string>
+    <string name="editor_warmth">الدفء</string>
+    <string name="editor_sharpness">الحدة</string>
+    <string name="filter_original">أصلي</string>
+    <string name="filter_vivid">حيوي</string>
+    <string name="filter_rivo_purple">توهج Rivo</string>
+    <string name="filter_noir">نوار</string>
+    <string name="filter_vintage">كلاسيكي</string>
+    <string name="filter_cinema">سينمائي</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_capture">التصوير والفيديو</string>
+    <string name="settings_photo_res">دقة الصور</string>
+    <string name="settings_video_quality">جودة الفيديو</string>
+    <string name="settings_fps">معدل الإطارات (FPS)</string>
+    <string name="settings_save_location">مكان الحفظ</string>
+    <string name="settings_section_ui">الواجهة والمساعدات</string>
+    <string name="settings_grid">خطوط الشبكة</string>
+    <string name="settings_histogram">الرسم البياني المباشر</string>
+    <string name="settings_leveler">ميزان الأفق</string>
+    <string name="settings_glass_intensity">ضبابية الزجاج</string>
+    <string name="settings_sound_haptics">الصوت والاهتزاز</string>
+    <string name="settings_shutter_sound">صوت الغالق</string>
+    <string name="settings_haptic_feedback">الاهتزاز التفاعلي</string>
+    <string name="settings_record_audio">تسجيل صوت الميكروفون</string>
+    <string name="settings_section_general">اللغة والخصوصية</string>
+    <string name="settings_language">لغة التطبيق</string>
+    <string name="lang_system">لغة النظام</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="settings_privacy_perms">الخصوصية والأذونات</string>
+    <string name="settings_hw_caps">قدرات كاميرا الجهاز</string>
+    <string name="res_max">أعلى دقة مدعومة</string>
+</resources>

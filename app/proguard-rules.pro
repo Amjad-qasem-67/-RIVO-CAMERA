@@ -1,0 +1,2 @@
+-keep class com.rivocamera.app.** { *; }
+-keepattributes *Annotation*
